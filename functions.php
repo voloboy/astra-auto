@@ -1,6 +1,6 @@
 <?php
 /**
- * Astra Auto — дочерняя тема для ниши «Автозапчасти»
+ * Astra Auto — дочерняя тема для ниши «Автосервис»
  */
 
 function astra_auto_enqueue_styles() {
